@@ -1,0 +1,152 @@
+[
+  {
+    "name": "HISTORY",
+    "clues": [
+      {
+        "value": 200,
+        "question": "Who was the first person to step on the moon?",
+        "answer": "Niel Armstrong"
+      },
+      {
+        "value": 400,
+        "question": "In what year did WWII end?",
+        "answer": "1945"
+      },
+      {
+        "value": 600,
+        "question": "Alexander the Great's greatest conquest was the campaign against this empire",
+        "answer": "Persian Achaemenid Empire"
+      },
+      {
+        "value": 800,
+        "question": "This dynasty was the last dynasty to rule China",
+        "answer": "Qing Dynasty"
+      },
+      {
+        "value": 1000,
+        "question": "This Roman Emperor is famously known for his agricultural pursuits after his reign",
+        "answer": "Diocletian"
+      }
+    ]
+  },
+  {
+    "name": "MATH",
+    "clues": [
+      {
+        "value": 200,
+        "question": "If you save $10 each week. how much will you have after 1 year?",
+        "answer": "$520"
+      },
+      {
+        "value": 400,
+        "question": "What is the sum of all angles of a hexagon?",
+        "answer": "720"
+      },
+      {
+        "value": 600,
+        "question": "What is 13% of 200?",
+        "answer": "26"
+      },
+      {
+        "value": 800,
+        "question": "This Greek Philosopher is famous for his geometric theorem which dictates the relationship between sides of a right-angled triangle",
+        "answer": "Pythagoras"
+      },
+      {
+        "value": 1000,
+        "question": "Find the remainder of the operation: (258 + 270 + 59 + 77) / 2",
+        "answer": "0"
+      }
+    ]
+  },
+  {
+    "name": "SCIENCE",
+    "clues": [
+      {
+        "value": 200,
+        "question": "Water boils at this temperature.",
+        "answer": "100\u00b0C, 212\u00b0F or 373.15K"
+      },
+      {
+        "value": 400,
+        "question": "This planet is known as the \"The Morning Star\"",
+        "answer": "Venus"
+      },
+      {
+        "value": 600,
+        "question": "What is the smallest unit of matter called?",
+        "answer": "Atom"
+      },
+      {
+        "value": 800,
+        "question": "What is the scientific name for 'human'?",
+        "answer": "Homo Sapien"
+      },
+      {
+        "value": 1000,
+        "question": "How are rainbows formed?",
+        "answer": "Reflection, refraction and dispersion of sunlight through raindrops"
+      }
+    ]
+  },
+  {
+    "name": "POP CULTURE",
+    "clues": [
+      {
+        "value": 200,
+        "question": "Who is the founder of Disney?",
+        "answer": "Walt Disney"
+      },
+      {
+        "value": 400,
+        "question": "Justin Beiber released this music video which went on to become the most disliked YT video of all time.",
+        "answer": "Baby"
+      },
+      {
+        "value": 600,
+        "question": "'Friends', the popular sitcom ran from 1994 to 2004. How many seasons does it have?",
+        "answer": "10"
+      },
+      {
+        "value": 800,
+        "question": "What is the most streamed song on Spotify as of 2026?",
+        "answer": "'Blinding Lights' by the Weekend"
+      },
+      {
+        "value": 1000,
+        "question": "Who is referred to as the 'Half-Blooded Prince' in the Harry Potter series?",
+        "answer": "Severus Snape"
+      }
+    ]
+  },
+  {
+    "name": "BRAINROT",
+    "clues": [
+      {
+        "value": 200,
+        "question": "What is the full form of 'IYKYK'?",
+        "answer": "If You Know You Know"
+      },
+      {
+        "value": 400,
+        "question": "Define the popular slang, 'extra'.",
+        "answer": "Dramatic, attention-seeking, trying too hard, doing too much"
+      },
+      {
+        "value": 600,
+        "question": "What is the act of hitting your face with a hammer to develop a more angular facial structure called?",
+        "answer": "Bonesmashing"
+      },
+      {
+        "value": 800,
+        "question": "This term is used by Westerners embracing or romantacizing the lifestyle of a particular East Asian country.",
+        "answer": "\"You met me at a very Chinese time in my life.\""
+      },
+      {
+        "value": 1000,
+        "question": "A satirical trend used to describe how mainstream AI treats questions related to Middle Eastern nations with extreme bias.",
+        "answer": "IsraelGPT"
+      }
+    ]
+  }
+]
